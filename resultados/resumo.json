@@ -1,0 +1,72 @@
+{
+  "data_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "raw_count": 5574,
+  "clean_count": 5159,
+  "duplicate_count": 415,
+  "conflict_groups": 0,
+  "split": {
+    "treino": {
+      "normal": 3162,
+      "spam": 449,
+      "total": 3611
+    },
+    "validacao": {
+      "normal": 677,
+      "spam": 97,
+      "total": 774
+    },
+    "teste": {
+      "normal": 678,
+      "spam": 96,
+      "total": 774
+    }
+  },
+  "features": 2991,
+  "epochs_run": 27,
+  "best_epoch": 21,
+  "training_seconds": 1.8129170999745838,
+  "baseline_seconds": 0.007474100013496354,
+  "parameters": 47889,
+  "confusion_matrix": [
+    [
+      677,
+      1
+    ],
+    [
+      8,
+      88
+    ]
+  ],
+  "metrics": [
+    {
+      "Modelo": "Classe majoritária",
+      "Acurácia": 0.875968992248062,
+      "Precisão spam": 0.0,
+      "Recall spam": 0.0,
+      "F1 spam": 0.0
+    },
+    {
+      "Modelo": "Regressão logística",
+      "Acurácia": 0.9664082687338501,
+      "Precisão spam": 1.0,
+      "Recall spam": 0.7291666666666666,
+      "F1 spam": 0.8433734939759037
+    },
+    {
+      "Modelo": "Rede neural MLP",
+      "Acurácia": 0.9883720930232558,
+      "Precisão spam": 0.9887640449438202,
+      "Recall spam": 0.9166666666666666,
+      "F1 spam": 0.9513513513513514
+    }
+  ],
+  "delta_f1": 0.10797785737544774,
+  "environment": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "seed": 42,
+  "threshold": 0.5
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "tipo": "Acerto",
+    "texto": "Sez, hows u & de arab boy? Hope u r all good give my love 2 evry1 love ya eshxxxxxxxxxxx",
+    "esperado": "normal",
+    "previsto": "normal",
+    "escore_spam": 0.0008594553328330725
+  },
+  {
+    "tipo": "Erro",
+    "texto": "TheMob>Yo yo yo-Here comes a new selection of hot downloads for our members to get for FREE! Just click & open the next link sent to ur fone...",
+    "esperado": "spam",
+    "previsto": "normal",
+    "escore_spam": 0.15969071827953715
+  }
+]
