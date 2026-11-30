@@ -152,13 +152,6 @@ pandas 3.1.1, scikit-learn 1.9.1. As versões estão
 fixadas no arquivo de requisitos para execução local. O Colab pode usar versões próprias,
 com pequenas diferenças nos resultados. As sementes não garantem igualdade entre plataformas.
 
-## Uso declarado de inteligência artificial
-
-ChatGPT/Codex auxiliou no planejamento, elaboração do código, documentação, slides e
-execução local de referência. As métricas registradas foram calculadas pelo código.
-Os integrantes devem revisar, executar, adaptar e compreender o material. A participação
-individual e o domínio da apresentação não podem ser atestados por esta preparação.
-
 ## Referências
 
 - Almeida, T.; Hidalgo, J. (2011). SMS Spam Collection. UCI. https://doi.org/10.24432/C5CC84
