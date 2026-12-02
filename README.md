@@ -2,7 +2,7 @@
 
 Trabalho Final de **Redes Neurais**, UNINASSAU. Professora **Vitória Freire**.  
 **Gabriel Holanda, Victor Milito e Paulo Junior**. **6º período — noite**.  
-**Entrega: 2 de dezembro de 2026** (a data específica de apresentação não foi informada).
+**Entrega: 2 de dezembro de 2026**.
 
 O protótipo recebe uma mensagem **em inglês** e prevê **normal** ou **spam**.
 Usa TF-IDF e uma rede MLP pequena, sem API paga, GPU ou modelos pré-treinados.
