@@ -155,8 +155,7 @@ com pequenas diferenças nos resultados. As sementes não garantem igualdade ent
 ## Uso declarado de inteligência artificial
 
 ChatGPT/Codex auxiliou no planejamento, elaboração do código e documentação. As métricas registradas foram calculadas pelo código.
-Nós, integrantes: revisamos, executamos, adaptamos e compreendemos o material. A participação
-individual e o domínio da apresentação não podem ser atestados por esta preparação.
+Nós, integrantes: revisamos, executamos, adaptamos e compreendemos o material.
 
 ## Referências
 
